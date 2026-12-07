@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-30T13:53:07.608Z",
+  "date": "2026-12-07T13:41:09.826Z",
   "engine": "claude",
   "model": "sonnet",
   "distilled": 8,
@@ -7,8 +7,8 @@
   "report": [
     "| en/google-helpful-content | unchanged |",
     "| fa/google-helpful-content | unchanged |",
-    "| en/google-seo-starter-guide | unchanged |",
-    "| fa/google-seo-starter-guide | unchanged |",
+    "| en/google-seo-starter-guide | AI failed: Claude Code: Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator. |",
+    "| fa/google-seo-starter-guide | AI failed: Claude Code: Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator. |",
     "| en/google-spam-policies | AI failed: Claude Code: Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator. |",
     "| fa/google-spam-policies | AI failed: Claude Code: Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator. |",
     "| en/google-title-links | unchanged |",
@@ -32,16 +32,6 @@
     "| en/google-robots-intro | unchanged |",
     "| fa/google-robots-intro | unchanged |",
     "| en/google-sitemaps | AI failed: Claude Code: Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator. |",
-    "| fa/google-sitemaps | AI failed: Claude Code: Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator. |",
-    "| en/google-ai-features | unchanged |",
-    "| fa/google-ai-features | unchanged |",
-    "| en/google-faceted-navigation | unchanged |",
-    "| en/google-localized-versions | unchanged |",
-    "| fa/google-localized-versions | unchanged |",
-    "| en/google-reviews-system | unchanged |",
-    "| en/search-console-performance | unchanged |",
-    "| fa/search-console-performance | unchanged |",
-    "| en/webdev-lcp | AI failed: Claude Code: Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator. |",
-    "| en/webdev-inp | AI failed: Claude Code: Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator. |"
+    "| fa/google-sitemaps | AI failed: Claude Code: Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator. |"
   ]
 }
